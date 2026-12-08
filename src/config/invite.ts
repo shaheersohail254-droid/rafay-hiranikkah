@@ -120,10 +120,10 @@ export interface InviteConfig {
 
 export const invite: InviteConfig = {
   meta: {
-    title: "Abdul Rafay Abbasi & Hira Faran | Nikkah Invitation",
+    title: "Nikkah of Abdul Rafay Abbasi & Hira Faran",
     description:
-      "With the blessings of Allah, Muhammad Jamil Abbasi & Shazia Jamil cordially invite you to the Nikkah of Abdul Rafay Abbasi & Hira Faran",
-    ogImage: "/og.jpg",
+      "With the blessings of Allah, Muhammad Jamil Abbasi & Shazia Jamil invite you",
+    ogImage: "/og-couple.jpg",
     siteUrl: "https://rafay-hira.vercel.app",
   },
   couple: {
