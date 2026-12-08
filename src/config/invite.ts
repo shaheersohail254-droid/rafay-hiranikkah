@@ -123,7 +123,7 @@ export const invite: InviteConfig = {
     title: "Nikkah of Abdul Rafay Abbasi & Hira Faran",
     description:
       "With the blessings of Allah, Muhammad Jamil Abbasi & Shazia Jamil invite you to the nikkah of Abdul Rafay Abbasi & Hira Faran",
-    ogImage: "/og-couple.jpg",
+    ogImage: "/og-couple.jpg"
 
   },
   couple: {
