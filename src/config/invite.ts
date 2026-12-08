@@ -122,8 +122,9 @@ export const invite: InviteConfig = {
   meta: {
     title: "Abdul Rafay Abbasi & Hira Faran | Nikkah Invitation",
     description:
-      "With the blessings of Allah, Muhammad Jamil Abbasi & Faran Tariq cordially invite you to the Nikkah of Abdul Rafay Abbasi & Hira Faran on Monday, 15 March at White Rose Executive.",
+      "With the blessings of Allah, Muhammad Jamil Abbasi & Shazia Jamil cordially invite you to the Nikkah of Abdul Rafay Abbasi & Hira Faran",
     ogImage: "/og.jpg",
+    siteUrl: "https://rafay-hira.vercel.app",
   },
   couple: {
     groom: { firstName: "Rafay", fullName: "Abdul Rafay Abbasi" },
