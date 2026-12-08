@@ -1,0 +1,100 @@
+"use client";
+
+import React from "react";
+import type { InviteConfig } from "@/config/invite";
+import {
+  InviteProviders,
+  useInviteContext,
+} from "@/components/providers/InviteProviders";
+import { Preloader } from "@/components/ui/Preloader";
+import { ScrollProgress } from "@/components/ui/ScrollProgress";
+import { MusicToggle } from "@/components/ui/MusicToggle";
+import { IntroGate } from "@/components/intro/IntroGate";
+import { Hero } from "@/components/sections/Hero";
+import { Ayah } from "@/components/sections/Ayah";
+import { EventDetails } from "@/components/sections/EventDetails";
+import { Programme } from "@/components/sections/Programme";
+import { Countdown } from "@/components/sections/Countdown";
+import { Venue } from "@/components/sections/Venue";
+import { Dua } from "@/components/sections/Dua";
+import { Rsvp } from "@/components/sections/Rsvp";
+import { Footer } from "@/components/sections/Footer";
+import { JaaliPattern } from "@/components/ornaments/Jaali";
+import { Petals } from "@/components/effects/Petals";
+
+function InviteViewport({ config }: { config: InviteConfig }) {
+  const { isOpened, isMusicPlaying, toggleMusic } = useInviteContext();
+
+  return (
+    <div className="relative min-h-[100dvh] w-full overflow-x-clip">
+      {/* Preloader & Intro Gate */}
+      <Preloader
+        monogram={config.couple.monogram}
+        heroImageSrc={config.images.heroCouple}
+      />
+      <IntroGate config={config} />
+
+      {/* Top Scroll Progress & Persistent Music Toggle */}
+      {isOpened && <ScrollProgress />}
+      {isOpened && config.features.music.enabled && (
+        <MusicToggle
+          isPlaying={isMusicPlaying}
+          onToggle={toggleMusic}
+          title={config.features.music.title}
+        />
+      )}
+
+      {/* Full-Screen Responsive Invitation Sheet across Mobile, Tablet, and Desktop */}
+      <main
+        className="relative w-full min-h-[100dvh] overflow-x-clip"
+        style={{ backgroundColor: "var(--bg)" }}
+      >
+        {/* Continuous 8-Point Geometric Jaali Lattice Across Entire Card */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 z-0 opacity-65"
+        >
+          <JaaliPattern className="w-full h-full" idPrefix="main-card-jaali" />
+        </div>
+
+        {/* Subtle Paper Grain Overlay (viewport-fixed to avoid full-document blend repaints) */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none fixed inset-0 z-30 paper-grain"
+        />
+
+        {/* Realistic Rose Petals Falling Gently Across Entire Invite */}
+        <Petals fixed density="medium" className="z-20" />
+
+        {/* Delicate Perimeter Gold Frame */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-2 sm:inset-3.5 lg:inset-5 rounded-2xl border border-[var(--gold)]/20 z-20"
+        />
+
+        <div className="relative z-10 w-full">
+          <Hero config={config} />
+          <Ayah config={config} />
+          <EventDetails config={config} />
+          {config.features.programme && <Programme config={config} />}
+          {config.features.countdown && <Countdown config={config} />}
+          <Venue config={config} />
+          <Dua config={config} />
+          <Rsvp config={config} />
+          <Footer config={config} />
+        </div>
+      </main>
+    </div>
+  );
+}
+
+export function InviteShell({ config }: { config: InviteConfig }) {
+  return (
+    <InviteProviders
+      musicEnabled={config.features.music.enabled}
+      musicSrc={config.features.music.src}
+    >
+      <InviteViewport config={config} />
+    </InviteProviders>
+  );
+}
