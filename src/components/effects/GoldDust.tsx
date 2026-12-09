@@ -37,6 +37,13 @@ export function GoldDust({ density = "medium", className = "" }: GoldDustProps) 
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     let goldColor = "#E6CD92";
 
+    const readGold = () => {
+      const v = getComputedStyle(document.documentElement)
+        .getPropertyValue("--gold-light")
+        .trim();
+      if (v) goldColor = v;
+    };
+
     const resize = () => {
       const parent = canvas.parentElement;
       width = parent ? parent.clientWidth : window.innerWidth;
@@ -44,14 +51,12 @@ export function GoldDust({ density = "medium", className = "" }: GoldDustProps) 
       canvas.width = Math.max(1, Math.floor(width * dpr));
       canvas.height = Math.max(1, Math.floor(height * dpr));
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const v = getComputedStyle(document.documentElement)
-        .getPropertyValue("--gold-light")
-        .trim();
-      if (v) goldColor = v;
+      readGold();
     };
 
     resize();
     window.addEventListener("resize", resize);
+    window.addEventListener("nikkah-theme-change", readGold);
 
     const motes: Mote[] = Array.from({ length: count }, () => ({
       x: Math.random() * width,
@@ -113,6 +118,7 @@ export function GoldDust({ density = "medium", className = "" }: GoldDustProps) 
     return () => {
       cancelAnimationFrame(rafId);
       window.removeEventListener("resize", resize);
+      window.removeEventListener("nikkah-theme-change", readGold);
       document.removeEventListener("visibilitychange", onVis);
       io.disconnect();
     };

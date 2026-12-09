@@ -76,14 +76,14 @@ export function Venue({ config }: { config: InviteConfig }) {
           <RevealText
             as="p"
             split="lines"
-            className="text-[10px] uppercase tracking-[0.32em] text-[var(--gold-dark)] font-medium mb-2"
+            className="text-[10px] uppercase tracking-[0.32em] text-[var(--gold-dark)] font-semibold mb-2"
           >
             {config.copy.venueEyebrow}
           </RevealText>
           <RevealText
             as="h2"
             split="words"
-            className="font-serif text-[clamp(1.75rem,6vw,2.15rem)] font-normal text-[var(--ink)]"
+            className="font-serif text-[clamp(1.75rem,6vw,2.15rem)] font-semibold text-[var(--ink)]"
           >
             {config.copy.venueHeading}
           </RevealText>
@@ -162,15 +162,15 @@ export function Venue({ config }: { config: InviteConfig }) {
 
           {/* Venue Details & Action Buttons */}
           <div className="p-6 sm:p-8 lg:w-1/2 flex flex-col justify-center text-center">
-            <h3 className="font-serif text-2xl font-medium text-[var(--ink)]">
+            <h3 className="font-serif text-2xl font-semibold text-[var(--ink)]">
               {event.venue.name}
             </h3>
             {event.venue.address && (
-              <p className="text-[14px] text-[var(--muted)] italic mt-1">
+              <p className="text-[14px] text-[var(--muted)] italic font-medium mt-1">
                 {event.venue.address}
               </p>
             )}
-            <p className="text-[12px] uppercase tracking-[0.22em] text-[var(--gold-dark)] mt-2.5 font-medium">
+            <p className="text-[12px] uppercase tracking-[0.22em] text-[var(--gold-dark)] mt-2.5 font-semibold">
               {event.displayDate} · {event.displayTime}
             </p>
 
@@ -204,7 +204,7 @@ export function Venue({ config }: { config: InviteConfig }) {
                 rel="noopener noreferrer"
                 variant="outline"
                 fullWidth
-                className="py-3 px-6 rounded-full text-[11.5px] uppercase tracking-[0.22em] font-medium"
+                className="py-3 px-6 rounded-full text-[11.5px] uppercase tracking-[0.22em] font-semibold"
               >
                 <svg
                   width="14"

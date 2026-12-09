@@ -54,7 +54,7 @@ export function FlipDigit({ value, label, pad = 2 }: FlipDigitProps) {
               exit={{ rotateX: 72, opacity: 0, y: 6 }}
               transition={{ duration: 0.42, ease: [0.22, 1, 0.36, 1] }}
               style={{ transformOrigin: "50% 50%", backfaceVisibility: "hidden" }}
-              className="font-serif text-[32px] md:text-[38px] font-medium tracking-wider gold-foil-static tabular-nums leading-none pt-1"
+              className="font-serif text-[32px] md:text-[38px] font-semibold tracking-wider gold-foil-static tabular-nums leading-none pt-1"
             >
               {formatted}
             </motion.span>
@@ -62,7 +62,7 @@ export function FlipDigit({ value, label, pad = 2 }: FlipDigitProps) {
         </div>
       </div>
 
-      <span className="text-[10px] uppercase tracking-[0.26em] text-[var(--gold-light)]/85 font-medium">
+      <span className="text-[10px] uppercase tracking-[0.26em] text-[var(--gold-light)]/90 font-semibold">
         {label}
       </span>
     </div>

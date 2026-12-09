@@ -118,14 +118,14 @@ export function Programme({ config }: { config: InviteConfig }) {
           <RevealText
             as="p"
             split="lines"
-            className="text-[10px] uppercase tracking-[0.32em] text-[var(--gold-dark)] font-medium mb-2"
+            className="text-[10px] uppercase tracking-[0.32em] text-[var(--gold-dark)] font-semibold mb-2"
           >
             {config.copy.programmeEyebrow}
           </RevealText>
           <RevealText
             as="h2"
             split="words"
-            className="font-serif text-[clamp(1.75rem,6vw,2.15rem)] font-normal text-[var(--ink)]"
+            className="font-serif text-[clamp(1.75rem,6vw,2.15rem)] font-semibold text-[var(--ink)]"
           >
             {config.copy.programmeHeading}
           </RevealText>
@@ -169,7 +169,7 @@ export function Programme({ config }: { config: InviteConfig }) {
                         <p className="text-[11px] uppercase tracking-[0.2em] text-[var(--gold-dark)] font-semibold">
                           {item.time}
                         </p>
-                        <p className="text-[17px] text-[var(--ink)] font-medium mt-0.5">
+                        <p className="text-[17px] text-[var(--ink)] font-semibold mt-0.5">
                           {item.title}
                         </p>
                         {config.features.urdu && item.urduTitle && (
@@ -200,7 +200,7 @@ export function Programme({ config }: { config: InviteConfig }) {
                         <p className="text-[11px] uppercase tracking-[0.2em] text-[var(--gold-dark)] font-semibold">
                           {item.time}
                         </p>
-                        <p className="text-[17px] text-[var(--ink)] font-medium mt-0.5">
+                        <p className="text-[17px] text-[var(--ink)] font-semibold mt-0.5">
                           {item.title}
                         </p>
                         {config.features.urdu && item.urduTitle && (

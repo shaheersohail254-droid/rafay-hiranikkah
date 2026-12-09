@@ -141,14 +141,14 @@ export function Countdown({ config }: { config: InviteConfig }) {
         <RevealText
           as="p"
           split="lines"
-          className="text-[10px] uppercase tracking-[0.32em] text-[var(--gold-light)]/85 font-medium mb-2"
+          className="text-[10px] uppercase tracking-[0.32em] text-[var(--gold-light)]/90 font-semibold mb-2"
         >
           {config.copy.countdownEyebrow}
         </RevealText>
         <RevealText
           as="h2"
           split="words"
-          className="font-serif text-[clamp(1.75rem,6vw,2.15rem)] font-normal text-[var(--night-ink)] mb-8"
+          className="font-serif text-[clamp(1.75rem,6vw,2.15rem)] font-semibold text-[var(--night-ink)] mb-8"
         >
           {config.copy.countdownHeading}
         </RevealText>
@@ -178,7 +178,7 @@ export function Countdown({ config }: { config: InviteConfig }) {
           </div>
         )}
 
-        <p className="mt-7 text-[11px] uppercase tracking-[0.26em] text-[var(--gold-light)]/75">
+        <p className="mt-7 text-[11px] uppercase tracking-[0.26em] text-[var(--gold-light)] font-semibold">
           {config.events[0]?.displayDate}
         </p>
       </div>

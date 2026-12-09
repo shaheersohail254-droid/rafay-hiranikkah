@@ -25,7 +25,7 @@ export function Ayah({ config }: { config: InviteConfig }) {
           <RevealText
             as="p"
             split="lines"
-            className="text-[9.5px] sm:text-[10px] uppercase tracking-[0.28em] sm:tracking-[0.32em] text-[var(--gold-dark)] font-medium mb-4"
+            className="text-[9.5px] sm:text-[10px] uppercase tracking-[0.28em] sm:tracking-[0.32em] text-[var(--gold-dark)] font-semibold mb-4"
           >
             {config.copy.ayahEyebrow}
           </RevealText>
@@ -47,13 +47,13 @@ export function Ayah({ config }: { config: InviteConfig }) {
             <Divider variant="crescent" idPrefix="ayah-div" />
           </DrawSVG>
 
-          {/* English Translation — line by line blur-to-sharp */}
+          {/* English Translation — line by line reveal */}
           <RevealText
             as="p"
             split="lines"
             stagger={0.1}
             blur
-            className="text-[16px] sm:text-[17px] italic leading-relaxed text-[var(--muted)] max-w-[300px] sm:max-w-[360px] lg:max-w-[400px]"
+            className="text-[16px] sm:text-[17px] italic font-medium leading-relaxed text-[var(--muted)] max-w-[300px] sm:max-w-[360px] lg:max-w-[400px]"
           >
             &ldquo;{config.islamic.ayah.translation}&rdquo;
           </RevealText>

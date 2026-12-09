@@ -46,7 +46,7 @@ export function Rsvp({ config }: { config: InviteConfig }) {
             </svg>
           </DrawSVG>
 
-          <div className="text-[19px] sm:text-[21px] font-serif text-[var(--ink)] leading-relaxed flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
+          <div className="text-[19px] sm:text-[21px] font-serif font-semibold text-[var(--ink)] leading-relaxed flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
             {config.lookingForward.map((name, i) => (
               <React.Fragment key={name}>
                 <span className="inline-block whitespace-nowrap">{name}</span>
@@ -62,10 +62,10 @@ export function Rsvp({ config }: { config: InviteConfig }) {
           {/* With Best Compliments */}
           {config.rsvp.compliments.length > 0 && (
             <div className="mt-6 pt-5 border-t border-[var(--gold)]/20">
-              <p className="text-[10px] uppercase tracking-[0.28em] text-[var(--muted)] mb-2.5">
+              <p className="text-[10px] uppercase tracking-[0.28em] text-[var(--muted)] font-semibold mb-2.5">
                 {config.rsvp.complimentsHeading}
               </p>
-              <div className="space-y-1.5 text-[14px]">
+              <div className="space-y-1.5 text-[14px] font-semibold">
                 {config.rsvp.compliments.map((person) => (
                   <div
                     key={person.name}
@@ -75,7 +75,7 @@ export function Rsvp({ config }: { config: InviteConfig }) {
                     <span className="text-[var(--gold)]">·</span>
                     <a
                       href={`tel:${person.phone.replace(/[^+\d]/g, "")}`}
-                      className="text-[var(--gold-dark)] underline underline-offset-4 decoration-[var(--gold)]/50 hover:decoration-[var(--gold-dark)] transition-colors"
+                      className="text-[var(--gold-dark)] font-semibold underline underline-offset-4 decoration-[var(--gold)]/50 hover:decoration-[var(--gold-dark)] transition-colors"
                     >
                       {person.phone}
                     </a>
@@ -95,11 +95,11 @@ export function Rsvp({ config }: { config: InviteConfig }) {
             <RevealText
               as="h2"
               split="words"
-              className="font-serif text-[clamp(1.75rem,6vw,2rem)] font-normal text-[var(--ink)]"
+              className="font-serif text-[clamp(1.75rem,6vw,2rem)] font-semibold text-[var(--ink)]"
             >
               {config.rsvp.heading}
             </RevealText>
-            <p className="text-[14px] text-[var(--muted)] italic mt-1.5">
+            <p className="text-[14px] text-[var(--muted)] italic font-medium mt-1.5">
               {config.rsvp.subheading}
             </p>
           </div>

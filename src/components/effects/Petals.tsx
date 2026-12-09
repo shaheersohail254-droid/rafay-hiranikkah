@@ -61,13 +61,14 @@ export function Petals({
     const readPalette = (): PetalPalette[] => {
       const style = getComputedStyle(document.documentElement);
       const p1 = style.getPropertyValue("--petal-1").trim() || "#E498A5";
+      const p2 = style.getPropertyValue("--petal-2").trim() || "#FAF0EE";
       return [
-        // Blush dusty-rose petal (deeper rose base -> soft blush tip)
-        { base: p1, tip: "#F6D4D9", edge: "#CF7D8D" },
-        // Warm porcelain-rose white petal (visible softly against ivory parchment)
-        { base: "#E9C7C5", tip: "#FAF0EE", edge: "#D5ACA9" },
-        // Soft tea-rose petal
-        { base: "#E5A5B0", tip: "#FCE8EB", edge: "#D18E9A" },
+        // Primary petal tone -> soft blend into secondary petal highlight
+        { base: p1, tip: p2, edge: p1 },
+        // Secondary rose-ivory tone
+        { base: p2, tip: "#FFFFFF", edge: p1 },
+        // Warm mid-blend petal
+        { base: p1, tip: "#FCE8EB", edge: p2 },
       ];
     };
 
@@ -82,8 +83,13 @@ export function Petals({
       palettes = readPalette();
     };
 
+    const onThemeChange = () => {
+      palettes = readPalette();
+    };
+
     resize();
     window.addEventListener("resize", resize);
+    window.addEventListener("nikkah-theme-change", onThemeChange);
 
     const spawnPetal = (initial = false): Petal => {
       // Depth factor creates subtle foreground/midground/background layers
@@ -205,6 +211,7 @@ export function Petals({
     return () => {
       cancelAnimationFrame(rafId);
       window.removeEventListener("resize", resize);
+      window.removeEventListener("nikkah-theme-change", onThemeChange);
       document.removeEventListener("visibilitychange", onVisibility);
       io.disconnect();
     };

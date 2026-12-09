@@ -24,16 +24,16 @@ export function Footer({ config }: { config: InviteConfig }) {
         </DrawSVG>
 
         {config.features.hashtag && (
-          <p className="text-[13px] tracking-[0.2em] text-[var(--gold-dark)] font-medium mb-2">
+          <p className="text-[13px] tracking-[0.2em] text-[var(--gold-dark)] font-semibold mb-2">
             {config.features.hashtag}
           </p>
         )}
 
-        <p className="text-[15px] italic text-[var(--muted)]">
+        <p className="text-[15px] italic font-medium text-[var(--muted)]">
           {config.copy.footerClosing}
         </p>
 
-        <p className="mt-4 text-[11px] uppercase tracking-[0.26em] text-[var(--muted)]/80">
+        <p className="mt-4 text-[11px] uppercase tracking-[0.26em] text-[var(--ink)] font-semibold">
           {config.couple.groom.firstName} &amp; {config.couple.bride.firstName} ·{" "}
           {config.events[0]?.displayDate}
         </p>

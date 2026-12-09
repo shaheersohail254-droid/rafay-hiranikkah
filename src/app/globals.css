@@ -4,13 +4,13 @@
   --bg: #faf6ee;
   --bg-2: #f1e8d8;
   --surface: #fffdf8;
-  --primary: #8a6a32;
+  --primary: #7b5421;
   --accent: #e7a9ae;
-  --gold: #b08d4c;
-  --gold-light: #e6cd92;
-  --gold-dark: #8a6a32;
-  --ink: #3d3426;
-  --muted: #6b5d47;
+  --gold: #a87e3c;
+  --gold-light: #e8c97a;
+  --gold-dark: #7b5421;
+  --ink: #4a2e10;
+  --muted: #6e491e;
   --night-bg: #17141f;
   --night-bg-2: #241e2b;
   --night-ink: #faf4e8;
@@ -48,6 +48,7 @@ body {
   background-color: var(--bg);
   color: var(--ink);
   font-family: var(--font-cormorant), Georgia, serif;
+  font-weight: 500;
   overflow-x: clip;
   min-height: 100dvh;
   text-rendering: optimizeLegibility;

@@ -16,7 +16,7 @@ export function Dua({ config }: { config: InviteConfig }) {
         <RevealText
           as="p"
           split="lines"
-          className="text-[10px] uppercase tracking-[0.32em] text-[var(--gold-dark)] font-medium mb-6"
+          className="text-[10px] uppercase tracking-[0.32em] text-[var(--gold-dark)] font-semibold mb-6"
         >
           {config.copy.duaEyebrow}
         </RevealText>
@@ -41,7 +41,7 @@ export function Dua({ config }: { config: InviteConfig }) {
           as="p"
           split="lines"
           blur
-          className="text-[16px] sm:text-[17px] italic leading-relaxed text-[var(--muted)] max-w-[310px] sm:max-w-[460px] lg:max-w-[540px]"
+          className="text-[16px] sm:text-[17px] italic font-medium leading-relaxed text-[var(--muted)] max-w-[310px] sm:max-w-[460px] lg:max-w-[540px]"
         >
           &ldquo;{config.islamic.dua.translation}&rdquo;
         </RevealText>

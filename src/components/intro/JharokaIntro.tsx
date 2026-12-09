@@ -383,10 +383,10 @@ export function JharokaIntro({
           ref={promptRef}
           className="mt-4 sm:mt-5 text-center z-30 flex flex-col items-center gap-1"
         >
-          <span className="text-[11px] uppercase tracking-[0.3em] text-[var(--gold-dark)] font-medium animate-pulse">
+          <span className="text-[11px] uppercase tracking-[0.3em] text-[var(--gold-dark)] font-semibold animate-pulse">
             {config.copy.introPrompt}
           </span>
-          <span className="text-[11px] italic text-[var(--muted)]">
+          <span className="text-[11px] italic font-medium text-[var(--muted)]">
             {config.couple.groom.firstName} &amp; {config.couple.bride.firstName} ·{" "}
             {config.events[0]?.displayDate}
           </span>

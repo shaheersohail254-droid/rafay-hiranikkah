@@ -315,7 +315,7 @@ export function Hero({ config }: HeroProps) {
           {/* Eyebrow */}
           <p
             ref={eyebrowRef}
-            className="text-[11px] sm:text-[12px] uppercase tracking-[0.32em] text-[var(--gold-dark)] font-medium mb-3 sm:mb-4 opacity-0"
+            className="text-[11px] sm:text-[12px] uppercase tracking-[0.32em] text-[var(--gold-dark)] font-semibold mb-3 sm:mb-4 opacity-0"
           >
             {config.copy.heroEyebrow}
           </p>
@@ -325,12 +325,12 @@ export function Hero({ config }: HeroProps) {
             ref={hostRef}
             className="max-w-[420px] text-[15px] sm:text-[16px] leading-relaxed text-[var(--muted)] mb-4 sm:mb-5 opacity-0"
           >
-            <p className="font-medium text-[var(--ink)] tracking-wide">
+            <p className="font-semibold text-[var(--ink)] tracking-wide">
               {config.families.groomParents}{" "}
               <span className="gold-foil-static italic mx-1">&amp;</span>{" "}
               {config.families.brideParents}
             </p>
-            <p className="italic mt-1">{config.families.hostLine}</p>
+            <p className="italic font-medium mt-1">{config.families.hostLine}</p>
           </div>
 
           {/* Couple Names — Script Hero Moment */}

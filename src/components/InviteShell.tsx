@@ -10,6 +10,7 @@ import { Preloader } from "@/components/ui/Preloader";
 import { ScrollProgress } from "@/components/ui/ScrollProgress";
 import { MusicToggle } from "@/components/ui/MusicToggle";
 import { IntroGate } from "@/components/intro/IntroGate";
+import { ColorStudio } from "@/components/ui/ColorStudio";
 import { Hero } from "@/components/sections/Hero";
 import { Ayah } from "@/components/sections/Ayah";
 import { EventDetails } from "@/components/sections/EventDetails";
@@ -33,6 +34,9 @@ function InviteViewport({ config }: { config: InviteConfig }) {
         heroImageSrc={config.images.heroCouple}
       />
       <IntroGate config={config} />
+
+      {/* Private Color Adjuster (?colors=1 only) */}
+      <ColorStudio defaultPreset={config.theme.preset} />
 
       {/* Top Scroll Progress & Persistent Music Toggle */}
       {isOpened && <ScrollProgress />}

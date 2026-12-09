@@ -146,7 +146,7 @@ function EventCard({
             <CornerFloral position="br" className="w-full h-full" />
           </DrawSVG>
 
-          <p className="text-[10px] uppercase tracking-[0.3em] text-[var(--gold-dark)] font-medium mb-2">
+          <p className="text-[10px] uppercase tracking-[0.3em] text-[var(--gold-dark)] font-semibold mb-2">
             Insha&rsquo;Allah
           </p>
 
@@ -156,16 +156,16 @@ function EventCard({
 
           {/* Elegant Calendar Block (Day + Number + Month, without year) */}
           <div className="my-5 py-4 border-y border-[var(--gold)]/25 flex flex-col items-center">
-            <span className="text-[11px] uppercase tracking-[0.32em] text-[var(--muted)]">
+            <span className="text-[11px] uppercase tracking-[0.32em] text-[var(--muted)] font-semibold">
               {cal.weekday}
             </span>
             <span
               ref={dayNumRef}
-              className="font-serif text-[clamp(3rem,12vw,3.75rem)] leading-none font-normal gold-foil-static my-1.5 tabular-nums"
+              className="font-serif text-[clamp(3rem,12vw,3.75rem)] leading-none font-semibold gold-foil-static my-1.5 tabular-nums"
             >
               {String(cal.day).padStart(2, "0")}
             </span>
-            <span className="text-[13px] uppercase tracking-[0.28em] text-[var(--ink)] font-medium">
+            <span className="text-[13px] uppercase tracking-[0.28em] text-[var(--ink)] font-semibold">
               {cal.monthOnly}
             </span>
           </div>
@@ -176,7 +176,7 @@ function EventCard({
               <span className="text-[10px] uppercase tracking-[0.26em] text-[var(--gold-dark)] font-semibold">
                 Time
               </span>
-              <span className="text-[var(--ink)] font-medium">
+              <span className="text-[var(--ink)] font-semibold">
                 {event.displayTime}
               </span>
             </div>
@@ -185,7 +185,7 @@ function EventCard({
               <span className="text-[10px] uppercase tracking-[0.26em] text-[var(--gold-dark)] font-semibold">
                 Venue
               </span>
-              <span className="text-[var(--ink)] font-medium text-[17px]">
+              <span className="text-[var(--ink)] font-semibold text-[17px]">
                 {event.venue.name}
               </span>
               {event.venue.address && (
@@ -209,14 +209,14 @@ export function EventDetails({ config }: { config: InviteConfig }) {
           <RevealText
             as="p"
             split="lines"
-            className="text-[10px] uppercase tracking-[0.32em] text-[var(--gold-dark)] font-medium mb-2"
+            className="text-[10px] uppercase tracking-[0.32em] text-[var(--gold-dark)] font-semibold mb-2"
           >
             {config.copy.eventsEyebrow}
           </RevealText>
           <RevealText
             as="h2"
             split="words"
-            className="font-serif text-[clamp(1.75rem,6vw,2.15rem)] font-normal text-[var(--ink)]"
+            className="font-serif text-[clamp(1.75rem,6vw,2.15rem)] font-semibold text-[var(--ink)]"
           >
             {config.copy.eventsHeading}
           </RevealText>
